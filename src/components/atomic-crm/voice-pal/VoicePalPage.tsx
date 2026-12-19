@@ -43,6 +43,7 @@ const AGENT_META: Record<string, { label: string; avatar: string; color: string 
   dev1: { label: "Dev1", avatar: "/avatars/dev1.jpg", color: "#4338ca" },
   dev2: { label: "Dev2", avatar: "/avatars/dev2.jpg", color: "#be123c" },
   vera: { label: "Vera", avatar: "/avatars/vera.jpg", color: "#047857" },
+  cohen: { label: "Mr Cohen", avatar: "/avatars/cohen.jpg", color: "#0d9488" },
 };
 
 function agentMeta(agent: string | null) {
